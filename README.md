@@ -24,7 +24,7 @@ Poner en práctica lo aprendido en Lógica de Programación mediante un juego se
 
 ## 4. Herramientas utilizadas
 
-- **Python 3:** lenguaje utilizado para crear el juego.
+- **Python :** lenguaje utilizado para crear el juego.
 - **Visual Studio Code:** programa utilizado para escribir y ejecutar el código.
 - **GitHub:** sitio utilizado para guardar y organizar los archivos del proyecto.
 
