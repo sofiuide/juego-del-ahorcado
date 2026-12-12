@@ -1,7 +1,7 @@
 # Juego del Ahorcado en Python
 
 **Proyecto integrador de la asignatura Lógica de Programación**  
-**Integrante:** [Escribe tu nombre completo]  
+**Integrante:** Sofia Almeida 
 **Fecha:** 12 de diciembre de 2026
 
 ## 1. Descripción del proyecto
