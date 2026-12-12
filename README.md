@@ -66,8 +66,7 @@ juego-del-ahorcado/
 │   ├── Diagrama-casos-de-uso.png
 │   └── Diagrama-arquitectura.png
 ├── documentacion/
-│   ├── Informe_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.docx
-│   └── Guion_Video_Demostrativo_FINAL.docx
+│   └── Informe_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pdf
 ├── presentacion/
 │   └── Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pptx
 ├── video/
@@ -85,12 +84,9 @@ El juego es un ejemplo sencillo de cómo la programación puede convertir una id
 
 ## 10. Archivos de la entrega
 
-- [Informe del proyecto](documentacion/Informe_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.docx)
-- [Guion del video](documentacion/Guion_Video_Demostrativo_FINAL.docx)
-- [Presentación](presentacion/Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pptx)
-- [Video demostrativo](video/Video_Demostrativo_Ahorcado.mp4)
-
-Los archivos se irán incorporando a sus respectivas carpetas para completar la entrega.
+- [Informe del proyecto (PDF)](documentacion/Informe_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pdf)
+- [Presentación (PowerPoint)](presentacion/Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pptx)
+- [Video demostrativo (MP4)](video/Video_Demostrativo_Ahorcado.mp4)
 
 ## 11. Repositorio
 
