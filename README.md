@@ -1,7 +1,7 @@
 # Juego del Ahorcado en Python
 
 **Proyecto integrador de la asignatura Lógica de Programación**  
-**Integrante:** Sofia Almeida 
+**Integrante:** Sofia Almeida  
 **Fecha:** 12 de diciembre de 2026
 
 ## 1. Descripción del proyecto
@@ -24,7 +24,7 @@ Poner en práctica lo aprendido en Lógica de Programación mediante un juego se
 
 ## 4. Herramientas utilizadas
 
-- **Python :** lenguaje utilizado para crear el juego.
+- **Python 3:** lenguaje utilizado para crear el juego.
 - **Visual Studio Code:** programa utilizado para escribir y ejecutar el código.
 - **GitHub:** sitio utilizado para guardar y organizar los archivos del proyecto.
 
@@ -63,9 +63,15 @@ juego-del-ahorcado/
 │   └── ahorcado.py
 ├── diagramas/
 │   ├── Diagrama-de-flujo-ahorcado.png
-│   ├── diagrama_flujo_ahorcado.md
 │   ├── Diagrama-casos-de-uso.png
 │   └── Diagrama-arquitectura.png
+├── documentacion/
+│   ├── Informe_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.docx
+│   └── Guion_Video_Demostrativo_FINAL.docx
+├── presentacion/
+│   └── Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pptx
+├── video/
+│   └── Video_Demostrativo_Ahorcado.mp4
 └── README.md
 ```
 
@@ -77,6 +83,15 @@ Para realizar el juego se utilizaron variables, una lista de frutas, la selecci�
 
 El juego es un ejemplo sencillo de cómo la programación puede convertir una idea en una herramienta interactiva. Puede utilizarse para entretenerse y practicar vocabulario. En el futuro se podrían agregar más categorías, niveles de dificultad y una pantalla con botones para jugar.
 
-## 10. Repositorio
+## 10. Archivos de la entrega
+
+- [Informe del proyecto](documentacion/Informe_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.docx)
+- [Guion del video](documentacion/Guion_Video_Demostrativo_FINAL.docx)
+- [Presentación](presentacion/Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pptx)
+- [Video demostrativo](video/Video_Demostrativo_Ahorcado.mp4)
+
+Los archivos se irán incorporando a sus respectivas carpetas para completar la entrega.
+
+## 11. Repositorio
 
 https://github.com/sofiuide/juego-del-ahorcado
