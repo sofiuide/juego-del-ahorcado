@@ -2,7 +2,7 @@
 
 **Proyecto integrador de la asignatura Lógica de Programación**  
 **Integrante:** Sofia Almeida  
-**Fecha:** 13 de diciembre de 2026
+**Fecha:** 12 de diciembre de 2026
 
 ## 1. Descripción del proyecto
 
@@ -68,6 +68,7 @@ juego-del-ahorcado/
 ├── documentacion/
 │   └── Informe_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pdf
 ├── presentacion/
+│   ├── Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pdf
 │   └── Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pptx
 ├── video/
 │   └── Video explivativo Proyecto (1).mp4
@@ -85,7 +86,8 @@ El juego es un ejemplo sencillo de cómo la programación puede convertir una id
 ## 10. Archivos de la entrega
 
 - [Informe del proyecto (PDF)](documentacion/Informe_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pdf)
-- [Presentación (PowerPoint)](presentacion/Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pptx)
+- [Presentación para visualizar (PDF)](presentacion/Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pdf)
+- [Presentación editable (PowerPoint)](presentacion/Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pptx)
 - [Video demostrativo (MP4)](video/Video%20explivativo%20Proyecto%20%281%29.mp4)
 
 ## 11. Repositorio
