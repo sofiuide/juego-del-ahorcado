@@ -1,5 +1,6 @@
-# Presentacion del proyecto
+# Presentación del proyecto
 
-La presentacion final en PowerPoint se encuentra en esta carpeta.
+En esta carpeta se encuentran las diapositivas finales en dos formatos:
 
-[Ver o descargar la presentacion](Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pptx)
+- [Abrir la presentación en PDF](Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pdf)
+- [Descargar la presentación en PowerPoint](Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pptx)
