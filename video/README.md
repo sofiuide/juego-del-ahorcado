@@ -1,5 +1,6 @@
 # Video demostrativo
 
-En esta carpeta se guarda el video final de demostracion del Juego del Ahorcado en formato MP4.
+El video de demostracion final del Juego del Ahorcado esta guardado en esta carpeta.
 
-Sube aqui la grabacion definitiva del proyecto. El video antiguo que esta en la raiz del repositorio se conserva hasta confirmar que el nuevo se haya subido correctamente.
+[Ver o descargar el video demostrativo](Video%20explivativo%20Proyecto%20%281%29.mp4)
+
