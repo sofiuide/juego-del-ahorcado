@@ -1,7 +1,5 @@
 # Presentacion del proyecto
 
-En esta carpeta se guarda la presentacion final en PowerPoint:
+La presentacion final en PowerPoint se encuentra en esta carpeta.
 
-- Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pptx
-
-Sube aqui la version final de las diapositivas.
+[Ver o descargar la presentacion](Presentacion_Proyecto_Integrador_Juego_del_Ahorcado_FINAL.pptx)
